@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I LOVE YOU JANM ❤️</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(45deg,#ff4d6d,#ff99ac);
+font-family:Arial,sans-serif;
+overflow:hidden;
+}
+
+h1{
+color:white;
+font-size:60px;
+text-align:center;
+animation:pulse 1.5s infinite;
+text-shadow:0 0 20px red;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+font-size:20px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff0066;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+@keyframes pulse{
+50%{transform:scale(1.1);}
+}
+
+.heart{
+position:absolute;
+color:red;
+animation:fly 6s linear infinite;
+}
+
+@keyframes fly{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-120vh);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>❤️ I LOVE YOU JANM ❤️</h1>
+
+<button onclick="openSong()">🎵 Qo'shiqni tinglash</button>
+
+<script>
+function openSong(){
+    // Bu yerga BKR qo'shig'ining rasmiy YouTube havolasini qo'ying.
+    window.open("https://youtu.be/V0qAq6ZLpic?si=Z6TP0fdUPbPtol-S/", "_blank");
+}
+
+function heart(){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(20+Math.random()*30)+"px";
+h.style.animationDuration=(3+Math.random()*4)+"s";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),7000);
+}
+
+setInterval(heart,250);
+</script>
+
+</body>
+</html>
